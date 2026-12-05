@@ -1,0 +1,36 @@
+2026-12-04 22:44:28.043: [INFO] CurrentProfilePath: C:\Users\mota-\AppData\Local\Temp\flutter_tools.35bac999\flutter_tools_chrome_device.bbba9617\Default
+2026-12-04 22:44:28.043: [INFO] Profiles total count: 1
+2026-12-04 22:44:28.043: [INFO] Profile: name=Seu Chrome path=C:\Users\mota-\AppData\Local\Temp\flutter_tools.35bac999\flutter_tools_chrome_device.bbba9617\Default lastActive=null
+2026-12-04 22:44:28.043: [INFO] LastUsedProfileDir: C:\Users\mota-\AppData\Local\Temp\flutter_tools.35bac999\flutter_tools_chrome_device.bbba9617\Default
+2026-12-04 22:44:28.043: [INFO] VisibilityChanged: 0
+2026-12-04 22:44:28.105: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 22:44:28.105: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 22:44:28.105: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 22:44:28.105: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 22:44:28.110: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-04 22:44:30.141: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-04 22:44:30.149: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-04 22:44:30.153: [INFO] Primary account changed.
+2026-12-04 22:44:30.153: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-12-04 22:44:30.173: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-04 22:44:35.711: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.712: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.712: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.712: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.713: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.713: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.713: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.713: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.715: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.716: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.716: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.716: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.717: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.717: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.717: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.717: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.717: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.718: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 22:44:35.732: [INFO] BookmarkBarPrefChanged showBar=0 showBarNTP=1
+2026-12-04 22:44:36.007: [INFO] Sync initialization duration: 5659ms
+2026-12-04 22:44:39.020: [INFO] BookmarksSnapshot Shutdown total=18 bar=8 other=1 mobile=9 showBar=0 showBarNTP=1

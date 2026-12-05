@@ -1,0 +1,180 @@
+{
+   "checksum": "9f9fb723b555f7ed0aabbd2aad5edf38",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13349281007085104",
+            "date_last_used": "0",
+            "guid": "71286597-759e-440d-bd40-0b0023ba1eba",
+            "id": "15",
+            "name": "",
+            "type": "url",
+            "url": "https://translate.google.com/?hl=es&sl=en&tl=pt&op=translate"
+         }, {
+            "date_added": "13349216665411451",
+            "date_last_used": "0",
+            "guid": "ab31c38a-00f6-4be5-b802-578c96ff4d0e",
+            "id": "16",
+            "name": "",
+            "type": "url",
+            "url": "https://www.twitch.tv/"
+         }, {
+            "date_added": "13349210775584369",
+            "date_last_used": "0",
+            "guid": "cd5cf29f-8caf-4b4b-a0bc-a30a95374e13",
+            "id": "17",
+            "name": "",
+            "type": "url",
+            "url": "https://www.youtube.com/"
+         }, {
+            "date_added": "13349217077569760",
+            "date_last_used": "0",
+            "guid": "7b3ff7e8-2c0e-40f8-b721-f13726c69d1f",
+            "id": "18",
+            "name": "",
+            "type": "url",
+            "url": "https://coub.com/hot"
+         }, {
+            "date_added": "13357448131224729",
+            "date_last_used": "0",
+            "guid": "1816445e-1909-41a7-b127-9c813bbf692e",
+            "id": "19",
+            "name": "",
+            "type": "url",
+            "url": "https://manganato.com/bookmark"
+         }, {
+            "date_added": "13357489735024377",
+            "date_last_used": "0",
+            "guid": "4202f44f-8c9c-462d-953b-dbdd106da022",
+            "id": "20",
+            "name": "",
+            "type": "url",
+            "url": "https://novelbin.com/b/the-beginning-after-the-end"
+         }, {
+            "date_added": "13349237549225554",
+            "date_last_used": "0",
+            "guid": "8071368f-1ab1-45ff-9908-3f5a5ef66cf2",
+            "id": "21",
+            "name": "",
+            "type": "url",
+            "url": "https://www.naturalreaders.com/online/"
+         }, {
+            "date_added": "13349216580947523",
+            "date_last_used": "0",
+            "guid": "7366e4c1-c088-4e77-8772-7fdbfb4b1dd9",
+            "id": "22",
+            "name": "",
+            "type": "url",
+            "url": "https://www.olx.com.br/computadores-e-acessorios/estado-to"
+         } ],
+         "date_added": "13440897867730713",
+         "date_last_used": "0",
+         "date_modified": "13357489735024377",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Barra de favoritos",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13359837704021880",
+            "date_last_used": "0",
+            "guid": "102e7d16-2c7b-4452-8356-879ce799b799",
+            "id": "23",
+            "name": "Hiper",
+            "type": "url",
+            "url": "https://alfamateriasconstrucao.hiper.com.br/#/login"
+         } ],
+         "date_added": "13440897867730713",
+         "date_last_used": "0",
+         "date_modified": "13359837704021880",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Outros favoritos",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13197399268632547",
+            "date_last_used": "0",
+            "guid": "90a754cb-4116-46b7-8897-00c69a7c5f47",
+            "id": "6",
+            "name": "Crunchyroll - Vê episódios de Naruto Shippuuden, Fairy Tail e outros animes grátis online",
+            "type": "url",
+            "url": "https://www.crunchyroll.com/pt-pt"
+         }, {
+            "date_added": "13198561098736986",
+            "date_last_used": "0",
+            "guid": "b5a6ee21-c7c9-4b93-9350-9428ed485dda",
+            "id": "7",
+            "name": "GetCOUB - Salvar vídeo, clipes de música coub.com скачать, сохранить",
+            "type": "url",
+            "url": "http://getcoub.ru/"
+         }, {
+            "date_added": "13198716964289548",
+            "date_last_used": "0",
+            "guid": "f5867635-9d45-44dc-af93-a705bd353e17",
+            "id": "8",
+            "name": "Wireless Access",
+            "type": "url",
+            "url": "http://ruckus.sistemafieto.com.br/user/guest_login.jsp?cookie=&redirecturl=http%3a%2f%2fhttp%3a%2f%2fruckus.sistemafieto.com.br%2fuser%2findex.jsp%3furl%3dhttp%253a%252f%252fhttp%253a%252f%252fconnectivitycheck.gstatic.com%252fgenerate%255f204"
+         }, {
+            "date_added": "13221174639538926",
+            "date_last_used": "0",
+            "guid": "10b5ac2d-617d-43dd-bfa5-536a69fad338",
+            "id": "9",
+            "name": "Assistir Madan No Ou To Vanadis - Episódio 1 Online",
+            "type": "url",
+            "url": "http://www.assistindoanimesonline.net/madan-no-ou-to-vanadis/episodio-1"
+         }, {
+            "date_added": "13221174659699241",
+            "date_last_used": "0",
+            "guid": "ce549c0f-131b-44b7-9f00-eae225c79711",
+            "id": "10",
+            "name": "Hitsugi No Chaika Episódio 1",
+            "type": "url",
+            "url": "https://www.animesorion.io/26719"
+         }, {
+            "date_added": "13221174758410602",
+            "date_last_used": "0",
+            "guid": "cf850430-39b6-42ae-8fbb-f3f3ee08a3a5",
+            "id": "11",
+            "name": "Aishen Qiaokeli-ing... Episode 1 English Sub/Dub",
+            "type": "url",
+            "url": "http://www.anime1.com/watch/aishen-qiaokeli-ing/episode-1"
+         }, {
+            "date_added": "13221455245918569",
+            "date_last_used": "0",
+            "guid": "e5d46482-6c57-4f0b-9e2f-d1c820e4d245",
+            "id": "12",
+            "name": "#ajuda-support",
+            "type": "url",
+            "url": "https://discordapp.com/channels/445578657226817556/449179341771898892"
+         }, {
+            "date_added": "13277586595721589",
+            "date_last_used": "0",
+            "guid": "ec473133-fe80-4c99-8856-fd618f3e9e11",
+            "id": "13",
+            "name": "Como corrigir o erro 0x0000011b de impressoras em rede do Windows",
+            "type": "url",
+            "url": "https://www.oficinadanet.com.br/windows/38223-como-corrigir-erro-0x0000011b-impressoras-em-rede-windows"
+         }, {
+            "date_added": "13278437510581723",
+            "date_last_used": "0",
+            "guid": "6ccdf599-ef34-4370-96c3-d665096eaf0e",
+            "id": "14",
+            "name": "O evento Web de Aniversário \"Em Busca das Lembranças\" já se encontra disponível - assista ao seu Teatro de Aniversário personalizado para ganhar Gemas Essenciais e outras recompensas",
+            "type": "url",
+            "url": "https://webstatic-sea.mihoyo.com/ys/event/e20210928review/index.html?sign_type=2&auth_appid=e20210928anniversary&authkey_ver=1&game_biz=hk4e_global&mhy_presentation_style=fullscreen&mhy_landscape=true&utm_source=ingame&utm_medium=mail&lang=pt&device_type=mobile&ext=%7b%22loc%22%3a%7b%22x%22%3a122.75634765625%2c%22y%22%3a200.2706756591797%2c%22z%22%3a975.3419799804688%7d%2c%22platform%22%3a%22Android%22%7d&game_version=OSRELAndroid2.1.0_R4458120_S4494066_D4494066&authkey=hQS2SaczJeZujaWdqteDI8AaEy%2bx5otx0Ij5K4%2bctBYS7s%2baywag0KVsSLQBsV1aggeGdmxNVpgcZVw3iqudsmHDsFU22B2ieaoCE37qlzz1sOMZHgxCHrdPZuH2Ah%2bKq5pxv1j7UkVQVR2ISPYWbyQtR6eCuVDBx7tM3WTooljDM5xmcvzU9AkO7FQAdxoF4d8oG3sxxNevHHsdwppqqrWZTDtEbE20XMp%2fyJbHKqPTAGm2TMAXpUhdT5oHn9i%2fPY1P%2bxZWiaP%2fsAxoNBP8M8WXwBaJlXSBe2FAIfAq9A19J20pFoFuNzE1Tnr0YR4njTxW%2bxLuQ3RwHdGMmyW9W1ZXr3sefa7JuXDBXdyDYm0ake8x%2bbauFQZaCr%2fTil94FN9NbknN%2bQYs1g8YlE3xzGD%2bHVkb36xYsmVjDHYCf%2fpe8OrbzVBhw47x698hFiexLJTZPU2I8apZw6kgvO%2fzBkZzy3w7nbfC0XSz3A54i%2b%2fEUiEOFSZ%2bYgh7Zs9qfjOUmvukHQGxbuPS6j9WJbhtQwBXf2y%2flX7qFsD7P3bnTnoFdI2WhLzNp8q7YL5q9oxh0aD4oRT0WFFhkFI%2byywqltQ2Nj0TOA%2bltbFOf4sXkDYC0TIxKGLESqLMi1YJjb7DcVnx2bMenWjt6VwPTTMBdC%2fQRSYaLkz3zB%2fFHLJZr3pVyT1axc1SN38cainpYsHlWVWOgZgyf4jF%2fWDgdMZQw2u0zxc7NPHMOO4kFodABZeqnbQciuj5Q2mwiBQXkppEzUr6OaS97VsU4wQGrMwCp5jsNUtScB41%2frl2ul0co%2ff%2b%2f9Rby%2btpX%2bfvDndXgGTXQ9wt2w62FhEWph6HZzgsSzB1L8MxKxCKbfl%2bdVCOfv0Is2CTWkXvbXJ8nZepxeR7wzn1IGX4fnKv2yjbhB27XOvIfNKPd%2fSggJKiwDsKDG%2fdotUgQRJqIcSgQ0jqi9oZfZWf9PUTN6n7Q5aAMx6faiX8d5wImkPTTh7%2fJnv7BGm7p%2brcHJ1G1pg8GwUFAc7w42onnsWLX5jMnkmDexFSj28C%2b9HNUcLdIPCmtPn2iNps67JxkWPfa6mQpPoRZcNsnJ%2bB7P2lNp1QPlqdO%2bVWkGJ6rKLnaFg0MwG2oPRejtaWKxZndXhJf4B2mOMILCN6%2by1VLm5EMrr0hNSHhWRt8m2nGTPpadFITlFQ63LHuN8ajxe9c%2fAaLEirZZU32VlDsEr5jBA3Z1OuwxGbNSS0Q%2fvkqhy9MAYSPlikELifwX0HwfdgDmFwIMZp7lB5s7qmYn4b9GQ3znt873TXLMZOxKyFch%2fDYs%2b6URM9nTVcKgH10MuIQFIcgM%2fQ2CbRWX4DLEYfTMhn1HL%2b%2bYxMZfCBCA%3d%3d"
+         } ],
+         "date_added": "13440897867730713",
+         "date_last_used": "0",
+         "date_modified": "13278437510581723",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Dispositivos móveis",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}
